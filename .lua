@@ -346,8 +346,8 @@ end;
 local cloneref: cloneref = cloneref or function(f) return f end;
 local TweenService: TweenService = cloneref(game:GetService('TweenService'));
 
-local CONTROL_IMAGE = "rbxthumb://type=Asset&id=86868808077613&w=150&h=150"
-local ICON = "rbxthumb://type=Asset&id=86868808077613&w=150&h=150"
+local CONTROL_IMAGE = "rbxthumb://type=Asset&id=84034634076837&w=150&h=150"
+local ICON = "rbxthumb://type=Asset&id=84034634076837&w=150&h=150"
 local UserInputService: UserInputService = cloneref(game:GetService('UserInputService'));
 local TextService: TextService = cloneref(game:GetService('TextService'));
 local RunService: RunService = cloneref(game:GetService('RunService'));
@@ -360,7 +360,7 @@ local CurrentCamera: Camera? = cloneref(workspace.CurrentCamera);
 
 local Compkiller = {
 	Version = '2.6',
-	Logo = "rbxassetid://120245531583106",
+	Logo = "rbxassetid://84034634076837",
 	Windows = {},
 	Scale = {
 		Window = UDim2.new(0, 485,0, 565),
